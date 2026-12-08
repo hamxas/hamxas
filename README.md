@@ -1,6 +1,4 @@
-- 👋 Hi, I’m @hamxas
-- 👀 I’m interested in DFIR and SOC
-- 🌱 I’m currently learning PMAT
+- 👋 Hi, I’m Hamaza
 - 💞️ I’m looking to collaborate on any about security
 - 📫 How to reach me hamza_056@live.com
 
